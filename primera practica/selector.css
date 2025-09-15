@@ -1,0 +1,52 @@
+/* Selector universal */
+
+/* * {
+    color: brown;
+} */
+
+
+/* Selector de etiquetas */
+
+/* h1, h2, h3, h5 {
+    color: green;
+} 
+
+
+ p {
+    color: aqua;
+} */
+
+/* Selector descendente */
+
+
+
+/*Selector de hijos*/
+
+/* div > p {
+    color: blue;
+}*/
+
+/*selector de atributos*/
+
+input[type = "password"] {
+    color: red;
+}
+
+/*herencia*/
+
+/*body {
+    color: red;
+}
+
+p {
+    color: green;
+    font-size: 30px;
+}*/
+
+div article {
+    color: aquamarine;
+}
+
+p {
+    color: blueviolet;
+}
